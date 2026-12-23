@@ -1,4 +1,7 @@
 # Mikan-Downloader
+
+https://github.com/misaka10843/autobgm < 更好更方便更小的下载器！
+
 蜜柑计划番剧下载器
 
 <img width="1907" height="960" alt="image" src="https://github.com/user-attachments/assets/f67065d0-c2e1-4561-bfcf-67f0884b680d" />
